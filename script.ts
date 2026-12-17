@@ -3,7 +3,7 @@ import * as BunnySDK from "@bunny.net/edgescript-sdk"
 const homepage = "https://harleyjwilson.com"
 const shortlinks = new Map([
   ["/now", `${homepage}/now/`],
-  ["/resume", `${homepage}/resume/`],
+  ["/resume", `${homepage}/resume.pdf`],
   ["/password", `https://xkcd.com/936/`],
 ])
 
