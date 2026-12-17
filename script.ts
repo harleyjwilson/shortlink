@@ -5,6 +5,8 @@ const shortlinks = new Map([
   ["/now", `${homepage}/now/`],
   ["/resume", `${homepage}/resume.pdf`],
   ["/password", `https://xkcd.com/936/`],
+  ["/linkedin", "https://www.linkedin.com/in/harleyjwilson/"],
+  ["/shortlink", "https://github.com/harleyjwilson/shortlink"],
 ])
 
 BunnySDK.net.http.serve((request) => {
